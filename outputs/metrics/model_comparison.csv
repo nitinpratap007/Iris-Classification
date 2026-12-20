@@ -1,0 +1,6 @@
+model,cv_accuracy_mean,cv_accuracy_std,cv_f1_macro_mean,cv_f1_macro_std,best_params
+SVM,0.9739,0.0522,0.9713,0.0574,"{""model__C"": 0.1, ""model__gamma"": ""scale"", ""model__kernel"": ""linear""}"
+Logistic Regression,0.9656,0.0506,0.9629,0.0556,"{""model__solver"": ""lbfgs""}"
+KNN,0.9572,0.0476,0.9561,0.0496,"{""model__n_neighbors"": 3, ""model__weights"": ""uniform""}"
+Decision Tree,0.9402,0.0593,0.9349,0.0694,"{""model__max_depth"": 4, ""model__min_samples_split"": 4}"
+Random Forest,0.9402,0.0649,0.9347,0.0743,"{""model__max_depth"": 2, ""model__n_estimators"": 50}"

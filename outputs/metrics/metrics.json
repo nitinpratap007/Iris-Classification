@@ -1,0 +1,58 @@
+{
+  "project": "Iris Flower Classification",
+  "selected_model": "SVM",
+  "best_params": {
+    "model__C": 0.1,
+    "model__gamma": "scale",
+    "model__kernel": "linear"
+  },
+  "cross_validation": {
+    "folds": 5,
+    "cv_accuracy_mean": 0.9739130434782609,
+    "cv_accuracy_std": 0.05217391304347827,
+    "cv_f1_macro_mean": 0.9712918660287082,
+    "cv_f1_macro_std": 0.05741626794258372
+  },
+  "test_metrics": {
+    "test_accuracy": 0.9333333333333333,
+    "test_f1_macro": 0.9333333333333332,
+    "classification_report": {
+      "setosa": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "versicolor": {
+        "precision": 0.9,
+        "recall": 0.9,
+        "f1-score": 0.9,
+        "support": 10.0
+      },
+      "virginica": {
+        "precision": 0.9,
+        "recall": 0.9,
+        "f1-score": 0.9,
+        "support": 10.0
+      },
+      "accuracy": 0.9333333333333333,
+      "macro avg": {
+        "precision": 0.9333333333333332,
+        "recall": 0.9333333333333332,
+        "f1-score": 0.9333333333333332,
+        "support": 30.0
+      },
+      "weighted avg": {
+        "precision": 0.9333333333333333,
+        "recall": 0.9333333333333333,
+        "f1-score": 0.9333333333333333,
+        "support": 30.0
+      }
+    }
+  },
+  "data_split": {
+    "train_size": 119,
+    "test_size": 30,
+    "random_state": 42
+  }
+}
